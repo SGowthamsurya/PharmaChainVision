@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# generated outputs
+dct_watermarked.png
+*_reveal.png
+!color_reveal/samples/*_reveal.png
+benchmarks/_lsb_tmp.png
+ROBUST_*.png
+DEBUG_*.png
+DIAGNOSTIC_*.png
+revealed*.png
